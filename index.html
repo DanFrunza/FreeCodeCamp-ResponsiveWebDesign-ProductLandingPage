@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Product Landing Page</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+
+        <header id="header">
+                <div class="logo">
+                    <img id="header-img" src="https://www.svgrepo.com/download/331519/openvpn.svg" alt="Product Logo">
+                    <h1>SecureVPN</h1>
+                </div>
+                <nav id="nav-bar">
+                    <ul>
+                        <li><a class="nav-link" href="#features">Features</a></li>
+                        <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+                        <li><a class="nav-link" href="#pricing">Pricing</a></li>
+                    </ul>
+                </nav>
+        </header>
+
+        <main id="main">
+            <h2 id="Welcome-Message">Welcome to Our VPN Site</h2>
+            <div id="form-div">
+                <form action="https://www.freecodecamp.com/email-submit" method="POST" id="form">
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                    <input type="submit" id="submit" value="Get Started">
+                </form>
+            </div>
+
+            <div id="features">
+                <h2>Features</h2>
+                <div class="feature-item">
+                    <h3>Strong Encryption</h3>
+                    <div class="figure">
+                        <img src="https://www.svgrepo.com/download/331519/openvpn.svg" alt="Encryption Icon">
+                        <p>Our VPN uses advanced encryption protocols to keep your internet traffic private and secure at all times.</p>
+                    </div>
+                    
+                  </div>
+                  
+                  <div class="feature-item">
+                    <h3>Global Server Network</h3>
+                    <div class="figure">
+                        <img src="https://www.svgrepo.com/download/125855/vpn.svg" alt="Server Icon">
+                        <p>Connect to servers in multiple countries to enjoy fast speeds and access to content worldwide.</p>
+                    </div>
+                  </div>
+                  
+                  <div class="feature-item">
+                    <h3>No-Logs Policy</h3>
+                    <div class="figure">
+                        <img src="https://www.svgrepo.com/download/341323/vpn-policy.svg" alt="Privacy Icon">
+                        <p>We respect your privacy and never track or store your online activity.</p>
+                    </div>
+                    
+                  </div>
+            </div>
+
+            <div id="how-it-works">
+                <h2>How It Works</h2>
+                <div class="video-container">
+                    <iframe id="video" width="560" height="315" src="https://www.youtube.com/embed/kpn2efj6xjI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div id="pricing">
+                <h2>Pricing</h2>
+                <div class="options-container">
+                    <div class="pricing-option">
+                        <h3>Basic Plan</h3>
+                        <h4>$5/month</h4>
+                        <p>Access to all servers, Standard speed, No-logs policy</p>
+                    </div>
+                    <div class="pricing-option">
+                        <h3>Premium Plan</h3>
+                        <h4>$10/month</h4>
+                        <p>Access to all servers, High speed, No-logs policy, Priority support</p>
+                    </div>
+                    <div class="pricing-option">
+                        <h3>Family Plan</h3>
+                        <h4>$15/month</h4>
+                        <p>Access to all servers, High speed, No-logs policy, Priority support, Up to 5 devices</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 SecureVPN.</p>
+            <p>freeCodeCamp Project</p>
+        </footer>
+
+    </body>
+</html>
