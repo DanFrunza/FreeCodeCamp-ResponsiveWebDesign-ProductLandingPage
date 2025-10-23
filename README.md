@@ -1,6 +1,6 @@
 # FreeCodeCamp-ResponsiveWebDesign-ProductLandingPage
 
-![Picture](ProductLandingPage1.png)
+![Picturev2](ProductLandingPage1.png)
 
 ![Picture](ProductLandingPage2.png)
 
